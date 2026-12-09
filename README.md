@@ -19,6 +19,10 @@ A lista completa, com cada ferramenta, o que ela cria sozinha e como aprovar, es
 
 Tudo passa por um arquivo de permissões que só você edita. Ela nunca apaga arquivos, nunca mexe nas pastas que você marcar como privadas e registra tudo o que faz num log.
 
+## Tecnologias
+
+Python 3.12, FastAPI e Uvicorn no servidor local, interface web em HTML, CSS e JavaScript aberta no Edge e ligada ao servidor por WebSocket. Conversa por voz com a API Live do Gemini (`google-genai`), Groq como reserva, edge-tts para a voz de emergência, SQLite para a memória e as pendências, Gmail API com OAuth e pypdf para ler PDFs.
+
 ## Do que você precisa
 
 - Windows 10 ou 11, com o Microsoft Edge (já vem instalado).
